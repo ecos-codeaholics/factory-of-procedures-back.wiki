@@ -18,17 +18,21 @@ Constant names
 
 Constant names Examples:
 
-static final int NUMBER = 5;
-static final ImmutableList<String> NAMES = ImmutableList.of("Ed", "Ann");
-static final Joiner COMMA_JOINER = Joiner.on(',');  // because Joiner is immutable
-static final SomeMutableType[] EMPTY_ARRAY = {};
-enum SomeEnum { ENUM_CONSTANT }
+> static final int NUMBER = 5;
+> static final ImmutableList<String> NAMES = ImmutableList.of("Ed", "Ann");
+> static final Joiner COMMA_JOINER = Joiner.on(',');  // because Joiner is immutable
+> static final SomeMutableType[] EMPTY_ARRAY = {};
+> enum SomeEnum { ENUM_CONSTANT }
 
-// Not constants
-static String nonFinal = "non-final";
-final String nonStatic = "non-static";
-static final Set<String> mutableCollection = new HashSet<String>();
-static final ImmutableSet<SomeMutableType> mutableElements = ImmutableSet.of(mutable);
+> // Not constants
+> static String nonFinal = "non-final";
+> final String nonStatic = "non-static";
+> static final Set<String> mutableCollection = new HashSet<String>();
+> static final ImmutableSet<SomeMutableType> mutableElements = ImmutableSet.of(mutable);
 
 Method/Function parameters: 
+
+Comments and Java documentation: follow codeAholics.xml format file and import it to Eclipse IDE (if you use Ecplipse).
+
+
 
