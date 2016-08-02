@@ -1,1 +1,34 @@
 Define here all coding standards that we will use in our project.
+
+Class names
+* Class names are written in UpperCamelCase.
+* Class names are typically nouns or noun phrases.
+* Test classes are named starting with the name of the class they are testing, and ending with Test.
+
+Method names
+* Method names are written in lowerCamelCase.
+* Method names are typically verbs or verb phrases (they perform an action)
+* Underscores may appear in JUnit test method names to separate logical components of the name. One typical pattern is test<MethodUnderTest>_<state>.
+
+Constant names
+
+* Constant names use CONSTANT_CASE: all uppercase letters, with words separated by underscores. 
+* Every constant is a static final field, but not all static final fields are constants. 
+* Merely intending to never mutate the object is generally not enough.
+
+Constant names Examples:
+
+static final int NUMBER = 5;
+static final ImmutableList<String> NAMES = ImmutableList.of("Ed", "Ann");
+static final Joiner COMMA_JOINER = Joiner.on(',');  // because Joiner is immutable
+static final SomeMutableType[] EMPTY_ARRAY = {};
+enum SomeEnum { ENUM_CONSTANT }
+
+// Not constants
+static String nonFinal = "non-final";
+final String nonStatic = "non-static";
+static final Set<String> mutableCollection = new HashSet<String>();
+static final ImmutableSet<SomeMutableType> mutableElements = ImmutableSet.of(mutable);
+
+Method/Function parameters: 
+
