@@ -1,4 +1,6 @@
-Define here all coding standards that we will use in our project (based on https://google.github.io/styleguide/javaguide.html).
+Define here all coding standards that we will use in our project 
+
+(the following is based on https://google.github.io/styleguide/javaguide.html).
 
 Class names
 * Class names are written in UpperCamelCase.
@@ -30,15 +32,14 @@ Constant names Examples:
 > static final Set<String> mutableCollection = new HashSet<String>();
 > static final ImmutableSet<SomeMutableType> mutableElements = ImmutableSet.of(mutable);
 
-Method/Function parameters: 
+Method/Function parameters: they all start with small "p" followed by the parameter name.
 
 Capitalization	
 * Capitalized all defines.
 * Lowercase all other identifiers and reserved words.
 * Messages being output to the user can be mixed-case so as to make a clean user presentation.
 
-
-Comments and Java documentation: follow codeAholics.xml format file and import it to Eclipse IDE (if you use Ecplipse). You find this file in our Google Drive.
+Comments and Java documentation: follow codeAholics.xml format file and import it to Eclipse IDE (if you use Eclipse). You find this file in our Google Drive (Equipo/codeAholics.xml).
 
 
 
