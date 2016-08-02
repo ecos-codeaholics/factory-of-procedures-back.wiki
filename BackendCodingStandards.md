@@ -1,4 +1,4 @@
-Define here all coding standards that we will use in our project.
+Define here all coding standards that we will use in our project (based on https://google.github.io/styleguide/javaguide.html).
 
 Class names
 * Class names are written in UpperCamelCase.
@@ -32,7 +32,7 @@ Constant names Examples:
 
 Method/Function parameters: 
 
-Comments and Java documentation: follow codeAholics.xml format file and import it to Eclipse IDE (if you use Ecplipse).
+Comments and Java documentation: follow codeAholics.xml format file and import it to Eclipse IDE (if you use Ecplipse). You find this file in our Google Drive.
 
 
 
