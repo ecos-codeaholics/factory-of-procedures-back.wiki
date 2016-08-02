@@ -32,6 +32,12 @@ Constant names Examples:
 
 Method/Function parameters: 
 
+Capitalization	
+* Capitalized all defines.
+* Lowercase all other identifiers and reserved words.
+* Messages being output to the user can be mixed-case so as to make a clean user presentation.
+
+
 Comments and Java documentation: follow codeAholics.xml format file and import it to Eclipse IDE (if you use Ecplipse). You find this file in our Google Drive.
 
 
