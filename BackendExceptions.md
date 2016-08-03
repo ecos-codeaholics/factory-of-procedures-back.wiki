@@ -1,1 +1,41 @@
-Some documentation on our custom Exception handling
+Muchachos, en pensando inicialmente en un modelo de errores como el siguiente:
+
+NotExistsObjectIntegrityException.error={objectName} con el valor {objectValue} no existe
+ReferenceIntegrityException.error={objectName} con valor {objectValue} no se encuentra asociado(a) a {objectNameReference} con valor {objectValueReference}
+OwnedObjectConditionException.error={objectName} con valor {objectValue} no se encuentra {evaluatedObjectValue}
+OwnedBusinessConditionException.error={objectName} con valor {objectValue} no se encuentro(a) asociada a {fieldNameValueList}
+AlreadyFulfilledBusinessConditionException.error={objectName} con valor {objectValue} ya tiene un(a) {fieldNameValueList}
+MajorDateException.error=La fecha ingresada ({targetDate}) no puede ser mayor a la {fieldName} ({sourceDate})
+MinorDateException.error=La fecha ingresada ({targetDate}) no puede ser menor a la {fieldName} ({sourceDate})
+EqualDateException.error=La fecha ingresada ({targetDate}) no puede ser igual a la {fieldName} ({sourceDate})
+MajorExceededAmountException.error={fieldName} ({objectValue}) no puede ser mayor a {objectValueTarget} {fieldNameObjectNameTarget}
+MinorExceededAmountException.error={fieldName} ({objectValue}) no puede ser menor a {objectValueTarget} {fieldNameObjectNameTarget}
+EqualExceededAmountException.error={fieldName} ({objectValue}) no puede ser igual a {objectValueTarget} {fieldNameObjectNameTarget}
+NotEnoughAmountException.error=El/La {objectName} ({objectFieldValue}) no tiene suficiente {fieldNameTarget}. (Valor Actual: {actualValue}, Valor comparado: {objectValueTarget})
+TotalSumAmountException.error=La suma de los {fieldName} ({objectValues}) no coinciden con el valor total {objectValueTarget}
+OwBHasContidionException.error={objectName} con valor {objectValue} posee {fieldNameValueList}.
+OwOHasContidionException.error={objectName} con valor {objectValue} se encuentra {evaluatedObjectValue}.
+NotExistBusinessIntegrityException.error={objectName} con el valor {objectValue} no tiene un(a) {evaluatedObjectName}.
+OwOUnmatchedConditionException.error={objectName} con valor {objectValue} para el {evaluatedFieldName}, valor actual {actualSourceValue} no coincide con el valor ingresado {expectedValues}
+OwBUnmatchedConditionException.error={objectName} con valor {objectValue} para el {evaluatedFieldName}, valor actual {actualObjectValue} no coincide con {fieldNameValueList}
+ObjectValidationCheckedException.error=La validación de los objetos de la capa de integracion falló. Verifique.
+UnknownSystemException.error=Excepción no controlada por el Sistema.
+JVMException.error=Excepción FATAL arrojada por la maquina virtual.
+ApplicationServerException.error=Excepción lanzada por el Servidor de Aplicaciones.
+DataBaseInteractionException.error=Excepción lanzada por interacción con Frameworks de Datos.
+InputParameterException.error=Error en los parámetros de entrada enviados al Framework.
+InputParameterException.NotNullException.error=El campo {fieldName} no puede ser NULO.
+BlankStringException.error=El valor del atributo {fieldName} no puede ser vacio.
+FileGeneratorException.error=Ocurrió una excepción al generar el archivo.
+AuthenticationException.WrongUserOrPasswordException.error=El usuario o passwork ingresados son incorrectos.
+AuthenticationException.NullPasswordException.error=El password ingresado es nulo o vacio, por favor verifique.
+ObjectValidationException.error=La validación de los objetos de entrada a la transacción falló. Verifique.
+AuthorizationException.FunctionalityAuthorizationException.error=El usuario no tiene permisos para la funcionalidad. FunctionalityId:[{functionality}]
+DataBaseInteractionException.FactoryGeneratorException.error=El generator no encontro ninguna fabrica a crear.
+SourceConfigurationException.OperationEntityException.error=Error encontrado al internar realizar la operación {operation} de un objeto en el archivo de configuración.
+SourceConfigurationException.EntityNotExistException.error=El nombre de la coleccion  {entityName} no existe.
+SourceConfigurationException.EntityNotExistException.EntityEmpty.error=No existe ninguna coleccion  registrada.
+DataBaseInteractionException.NullArrayTypeException.error=El tipo del arreglo debe ser establecido con la anotación ArrayType desde el campo [{fieldName}].
+DataBaseInteractionException.TypeNotSupportedException.default.error=El tipo de anotación no es soportado para el campo {fieldName}.
+DataBaseInteractionException.TypeNotSupportedException.type1.error=El tipo [{type}] para el atributo [{fieldName}] no es soportado por un Array.
+NoResultException.error=No se encontraron resultados
