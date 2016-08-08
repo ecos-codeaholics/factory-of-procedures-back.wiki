@@ -1,7 +1,9 @@
-Muchachos, he pensando inicialmente en un modelo de errores como el siguiente:
+(Muchachos, he pensando inicialmente en un modelo de errores como el siguiente)
 
-1. NotExistsObjectIntegrityException.error={objectName} con el valor {objectValue} no existe
-2. ReferenceIntegrityException.error={objectName} con valor {objectValue} no se encuentra asociado(a) a {objectNameReference} con valor {objectValueReference}
+# Custom Exceptions handlers. Proposal:
+
+1. **NotExistsObjectIntegrityException**.error={objectName} con el valor {objectValue} no existe
+2. **ReferenceIntegrityException**.error={objectName} con valor {objectValue} no se encuentra asociado(a) a {objectNameReference} con valor {objectValueReference}
 3. OwnedObjectConditionException.error={objectName} con valor {objectValue} no se encuentra {evaluatedObjectValue}
 4. OwnedBusinessConditionException.error={objectName} con valor {objectValue} no se encuentro(a) asociada a {fieldNameValueList}
 5. AlreadyFulfilledBusinessConditionException.error={objectName} con valor {objectValue} ya tiene un(a) {fieldNameValueList}
@@ -34,8 +36,8 @@ Muchachos, he pensando inicialmente en un modelo de errores como el siguiente:
 41. DataBaseInteractionException.FactoryGeneratorException.error=El generator no encontro ninguna fabrica a crear.
 42. SourceConfigurationException.OperationEntityException.error=Error encontrado al internar realizar la operación {operation} de un objeto en el archivo de configuración.
 43. SourceConfigurationException.EntityNotExistException.error=El nombre de la coleccion  {entityName} no existe.
-44. SourceConfigurationException.EntityNotExistException.EntityEmpty.error=No existe ninguna coleccion  registrada.
+44.** SourceConfigurationException**.EntityNotExistException.EntityEmpty.error=No existe ninguna coleccion  registrada.
 45. DataBaseInteractionException.NullArrayTypeException.error=El tipo del arreglo debe ser establecido con la anotación ArrayType desde el campo [{fieldName}].
-46. DataBaseInteractionException.TypeNotSupportedException.default.error=El tipo de anotación no es soportado para el campo {fieldName}.
-47. DataBaseInteractionException.TypeNotSupportedException.type1.error=El tipo [{type}] para el atributo [{fieldName}] no es soportado por un Array.
+46. **DataBaseInteractionException**.TypeNotSupportedException.default.error=El tipo de anotación no es soportado para el campo {fieldName}.
+47. **DataBaseInteractionException**.TypeNotSupportedException.type1.error=El tipo [{type}] para el atributo [{fieldName}] no es soportado por un Array.
 48. NoResultException.error=No se encontraron resultados
