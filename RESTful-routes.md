@@ -12,15 +12,19 @@ There are 5 basic fundamentals of web which are leveraged to create REST service
 1. Communication are done by representation.
 1. Be Stateless.
 
-For more detailed information http://www.codeproject.com/Articles/283550/Implementing-important-principles-of-REST-using
+
 
 ***
 
+For more detailed information about fundamentals http://www.codeproject.com/Articles/283550/Implementing-important-principles-of-REST-using
 
-For more detailed infromation http://blog.mwaysolutions.com/2014/06/05/10-best-practices-for-better-restful-api/
+For more detailed information about best practices http://blog.mwaysolutions.com/2014/06/05/10-best-practices-for-better-restful-api/
+
+For more detailed information about best practices http://www.codeproject.com/Articles/283550/Implementing-important-principles-of-REST-using
 
 
-No se ve en la pagina
+
+
 
 
 
