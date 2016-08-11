@@ -27,7 +27,7 @@ There are 10 best practices to design RESTful services
 9. Handle Errors with HTTP status codes.
 10. Allow overriding HTTP method.
 
-##My proposal is best describe en our TWIKI RESTful routes proposal
+##My proposal is describe in our TWIKI 
 
 ***
 
