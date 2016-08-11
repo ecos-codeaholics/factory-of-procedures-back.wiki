@@ -14,6 +14,15 @@ There are 5 basic fundamentals of web which are leveraged to create REST service
 
 ***
 
+There are 10 best practices to design RESTful services
+
+1. Use nouns but not verbs.
+Resource	GET	POST	PUT	DELETE
+		read	create	update	delete
+
+/procedures	Returns a list of procedures	Create a new procedure	Update some paramenter of procedures	Delete all procedures
+/procedures/711	Returns a specific procedure	Method not allowed (405)	Updates a specific prucedures	Deletes a specific procedure
+
 
 
 
