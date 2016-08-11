@@ -3,3 +3,7 @@ REST = Arquitectural style to create APIs internet services oriented, exploits t
 
 RESTful = tipically used to refer to web services implmenting such an arquitecture.
 
+####REST
+There are 5 basic fundamentals of web which are leveraged to create REST services.
+
+
