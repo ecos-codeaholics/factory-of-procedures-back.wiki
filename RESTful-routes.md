@@ -7,13 +7,13 @@
 There are 5 basic fundamentals of web which are leveraged to create REST services.
 1. Everything is a Resource
 
-2. Every Resource is Identified by a Unique Identifier
+1. Every Resource is Identified by a Unique Identifier
 
-3. Use Simple and Uniform Interfaces
+1. Use Simple and Uniform Interfaces
 
-4. Communication is Done by Representation
+1. Communication is Done by Representation
 
-4. Communication is Done by Representation
+1. Communication is Done by Representation
 No se ve en la pagina
 
 
