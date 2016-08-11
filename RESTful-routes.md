@@ -17,6 +17,8 @@ For more detailed information http://www.codeproject.com/Articles/283550/Impleme
 ***
 
 
+For more detailed infromation http://blog.mwaysolutions.com/2014/06/05/10-best-practices-for-better-restful-api/
+
 
 No se ve en la pagina
 
