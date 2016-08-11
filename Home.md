@@ -6,7 +6,7 @@ Summary of coding standards (Java): [BackendCodingStandards](/ecos-codeaholics/f
 
 ## RESTful
 
-Routes proposal: [RESTFul](/ecos-codeaholics/factory-of-procedures-back/wiki/RESTful)
+Routes proposal: [RESTFul](/ecos-codeaholics/factory-of-procedures-back/wiki/RESTful-routes)
 
 ## Logging
 
