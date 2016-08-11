@@ -16,6 +16,8 @@ There are 5 basic fundamentals of web which are leveraged to create REST service
 
 1. Be Stateless.
 
+For more detailed information http://www.codeproject.com/Articles/283550/Implementing-important-principles-of-REST-using
+
 
 No se ve en la pagina
 
