@@ -5,15 +5,15 @@
 ####RESTful = tipically used to refer to web services implmenting such an arquitecture.
 
 There are 5 basic fundamentals of web which are leveraged to create REST services.
-1. a
+1. Everything is a Resource
 
-2. b
+2. Every Resource is Identified by a Unique Identifier
 
-3. c
+3. Use Simple and Uniform Interfaces
 
-4. d
+4. Communication is Done by Representation
 
-5. e
+5. Be Stateless
 
 
 
