@@ -19,10 +19,15 @@ There are 10 best practices to design RESTful services
 1. Use nouns but not verbs.
 2. Get method and query parameters should not alter the state.
 3. Use plural nouns.
+4. Use sub-resources for relations.
+5. Use HTTP headers for serialization formats.
+6. Use HATEOAS
+7. Provide filtering, sorting, field selection and paging for collections.
+8. Version your API.
+9. Handle Errors with HTTP status codes.
+10. Allow overriding HTTP method.
 
-
-
-
+##My proposal is best describe en our TWIKI 
 
 ***
 
