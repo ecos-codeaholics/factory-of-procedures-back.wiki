@@ -1,6 +1,6 @@
-(Muchachos, he pensando inicialmente en un modelo de errores como el siguiente)
-
 # Custom Exceptions handlers. Proposal:
+
+**OK**: means highs priority. implement
 
 1. **NotExistsObjectIntegrityException**.error={objectName} con el valor {objectValue} no existe - **Ok**
 2. **ReferenceIntegrityException**.error={objectName} con valor {objectValue} no se encuentra asociado(a) a {objectNameReference} con valor {objectValueReference}
