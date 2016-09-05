@@ -1,6 +1,7 @@
 # Custom Exceptions handlers. Proposal:
 
 **OK**: means highs priority. implement
+**DONE**: means implemented
 
 1. **NotExistsObjectIntegrityException**.error={objectName} con el valor {objectValue} no existe - **Ok**
 2. **ReferenceIntegrityException**.error={objectName} con valor {objectValue} no se encuentra asociado(a) a {objectNameReference} con valor {objectValueReference}
@@ -29,7 +30,7 @@
 34. **InputParameterException**.NotNullException.error=El campo {fieldName} no puede ser NULO. 
 35. **BlankStringException**.error=El valor del atributo {fieldName} no puede ser vacio.
 36. **FileGeneratorException**.error=Ocurrió una excepción al generar el archivo.
-37. **AuthenticationException**.WrongUserOrPasswordException.error=El usuario o passwork ingresados son incorrectos.  - **Ok**
+37. **AuthenticationException**.WrongUserOrPasswordException.error=El usuario o password ingresados son incorrectos.  - **Ok-DONE**
 38. **AuthenticationException**.NullPasswordException.error=El password ingresado es nulo o vacio, por favor verifique.  - **Ok**
 39. **ObjectValidationException**.error=La validación de los objetos de entrada a la transacción falló. Verifique.
 40. **AuthorizationException**.FunctionalityAuthorizationException.error=El usuario no tiene permisos para la funcionalidad. FunctionalityId:[{functionality}]
